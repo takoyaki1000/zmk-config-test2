@@ -1,0 +1,6 @@
+if SHIELD_TEST_KEY
+
+config ZMK_KEYBOARD_NAME
+    default "test-key"
+
+endif # SHIELD_TEST_KEY
