@@ -21,9 +21,3 @@
 include:
   - board: seeeduino_xiao_ble
     shield: test_key
-  # Temporary: USB logging build for debugging the PMW3610 sensor
-  - board: seeeduino_xiao_ble
-    shield: test_key
-    snippet: zmk-usb-logging
-    cmake-args: -DCONFIG_PMW3610_LOG_LEVEL_DBG=y -DCONFIG_PMW3610_INIT_POWER_UP_EXTRA_DELAY_MS=10000
-    artifact-name: test_key_LOG
